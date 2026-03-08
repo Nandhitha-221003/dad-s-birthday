@@ -1,0 +1,61 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="style3.css">
+    </head>
+    <body>
+        <div class="head"><h1><center>THIS IS FOR YOUU...</center></h1></div>
+        <div class="main">
+            <div class="firstdiv">
+                <div >
+                    <img src="simage.jpeg" alt="our photo" class="photo" >
+                </div>
+                <div class="but">
+                    <button class="heart-btn" onclick="playMusic()">&#129293</button>
+                    <button class="heart-btn" onclick="video.html"><a href="video.html">&#129293</a></button>
+                </div>
+            </div>
+            <div class="seconddiv">
+                <div class="heading"><h1><center>To View Your Letter</center></h1></div>
+                <form  onsubmit="return validatelogin()">
+                    <br>
+
+                    <div class="name">
+                        Name
+                    </div>
+                    
+                    <input type="text" name="name" id="username"placeholder="  Enter your name" class="namefield"><br>
+                    <div class="name1">
+                        Password
+                    </div>
+                    <input type="password" name="pass" id="password" class="namefield">
+                    <br>
+                    <button value="Submit"  class="namefield1" onclick="validatelogin()">Submit</button>
+                    <p id="error"></p>
+                </form>
+            </div>
+            <audio id="bgmusic" loop>
+                <source src="ringtone.mp4.mpeg" type="audio/mpeg">
+            </audio>
+            <script>
+                function playMusic(){
+                     var music=document.getElementById("bgmusic");
+                     music.play();
+                 }
+                 function validatelogin(){
+                    let user=document.getElementById("username").value;
+                     let pass=document.getElementById("password").value;
+                    if(user==="srinivas" && pass==="padmasrinu1213"){
+                        window.location.href="letter.html";
+                        return false;
+
+                    }
+                    else{
+                        document.getElementById("error").innerText="Invalid details";
+                        return false;
+                    }
+                 }
+            </script>
+    </body>
+    
+
+</html>
